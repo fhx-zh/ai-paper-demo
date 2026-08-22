@@ -53,7 +53,7 @@ The entire system consists of three subsystems: the embodied interaction subsyst
 2. **Hierarchical memory:** Distinguishes between transient activation, stable storage, and faint traces, mimicking the formation—fading—reactivation cycle of human memory.
 3. **Intrinsic drive:** Relies on curiosity, mastery, and social feedback for autonomous learning rather than external reward signals.
 4. **Gradual consolidation:** New memories are first stored briefly and gradually solidified through repeated activation; rarely accessed memories fade progressively.
-5. **Value alignment:** Safety constraints are embedded throughout the architecture. This principle does not correspond to an independent subsystem but serves as a design constraint贯穿 (贯穿 =贯穿) the embodied interaction, memory management, and motivation-driven modules.
+5. **Value alignment:** Safety constraints are embedded throughout the architecture. This principle does not correspond to an independent subsystem but serves as a design constraint permeating the embodied interaction, memory management, and motivation-driven modules.
 
 ### 3.2 Overview of the Three Subsystems
 
